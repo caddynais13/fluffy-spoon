@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chọn khối của bạn</title>
+  <style>
+	div, button{
+		margin: auto;
+		padding: 12px;
+		border: 4px solid black;
+		border-radius: 8px
+	}
+
+	button{
+		width: 300px;
+		border-width: 3px;
+		border-radius: 8px;
+		font-size: 18px;
+
+		transition: background-color 0.3s ease, border-width 0.3s ease;
+	}
+	
+	a{
+		color: black;
+		font-size: 24px;
+	}
+  
+	#container{
+		margin: auto auto;
+		padding: 24px;
+		width: 80%;
+		height: 500px;
+		text-align: center;
+		align-items: center;
+		background-color: white;
+	}
+	
+	.clickclick{
+		margin: 20px;
+	}
+	
+	#l10{background-color: #93e793;}
+	#l11{background-color: #8f8fe9;}
+	#l12{background-color: #ee7f7f;}
+
+	#l10:hover{background-color: #c7ecc7;}
+	#l11:hover{background-color: #c0c0eb;}
+	#l12:hover{background-color: #eec4c4;}
+
+	#l10:active{background-color: #61b161;}
+	#l11:active{background-color: #5b5bc5;}
+	#l12:active{background-color: #d45959;}
+	
+  </style>
+</head>
+<body style="margin: 20px ;background-color:#FFEEDD; font-family: Arial">
+  <div id="container">
+	<h1>Hãy chọn khối của bạn để chúng tớ đưa ra bộ câu hỏi phù hợp</h1>
+	<a href="https://www.google.com/search?q=m%C3%A8o"><button class="clickclick" id="l10" href="https://www.google.com/search?q=m%C3%A8o">Khối 10 (link này ra con mèo)</button></a>
+	<a href="https://www.google.com/search?q=c%C3%A1o"><button class="clickclick" id="l11" href="https://www.google.com/search?q=c%C3%A1o">Khối 11 (link này ra con cáo)</button></a>
+	<a href="https://www.google.com/search?q=th%E1%BB%8F"><button class="clickclick" id="l12" href="https://www.google.com/search?q=th%E1%BB%8F">Khối 12 (link nào ra con thỏ)</button></a>
+  </div>
+</body>
+</html>
