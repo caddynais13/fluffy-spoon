@@ -5,18 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chọn khối của bạn</title>
   <style>
-	div, button{
-		margin: auto;
-		padding: 12px;
-		border: 4px solid black;
-		border-radius: 8px
+	body{ /*SPAGETTI CODE*/
+		margin: 10px; 
+		background: linear-gradient(160deg,rgba(96, 173, 204, 1) 0%, rgba(156, 247, 205, 1) 50%, rgba(237, 221, 83, 1) 100%);
+		font-family: Arial;
+		height: 100vh;
 	}
 
 	button{
-		width: 300px;
+		margin: auto;
+		padding: 12px;
+		border: 4px solid black;
+		border-radius: 8px;
+		min-width: 12em;
 		border-width: 3px;
 		border-radius: 8px;
-		font-size: 18px;
+		font-size: 0.8em;
+		font-weight: bolder;
 
 		transition: background-color 0.3s ease, border-width 0.3s ease;
 	}
@@ -27,17 +32,30 @@
 	}
   
 	#container{
-		margin: auto auto;
+		margin: 3vh auto;
+		border: 4px solid black;
+		border-radius: 8px;
 		padding: 24px;
 		width: 80%;
-		height: 500px;
+		min-height: 75vh;
 		text-align: center;
 		align-items: center;
-		background-color: white;
+		background-color: rgba(255, 255, 255, 0.6);
+	}
+
+	#button_container{
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		width: 100%;
+		height: auto;
+		align-content: center;
+		flex-direction: column;
+		flex-wrap: nowrap;
 	}
 	
 	.clickclick{
-		margin: 20px;
+		margin: 15px;
 	}
 	
 	#l10{background-color: #93e793;}
@@ -54,12 +72,14 @@
 	
   </style>
 </head>
-<body style="margin: 20px ;background-color:#FFEEDD; font-family: Arial">
+<body>
   <div id="container">
 	<h1>Hãy chọn khối của bạn để chúng tớ đưa ra bộ câu hỏi phù hợp</h1>
-	<a href="https://www.google.com/search?q=m%C3%A8o"><button class="clickclick" id="l10">Khối 10 (link này ra con mèo)</button></a>
-	<a href="https://play.blooket.com/play?hwId=6b1ac1ab60e3840e5beab64f"><button class="clickclick" id="l11">Khối 11 (thử nghiệm)</button></a>
-	<a href="https://www.google.com/search?q=th%E1%BB%8F"><button class="clickclick" id="l12">Khối 12 (link nào ra con thỏ)</button></a>
+	<div id="button_container">
+		<a href="https://www.google.com/search?q=m%C3%A8o"><button class="clickclick" id="l10" href="https://www.google.com/search?q=m%C3%A8o">Khối 10</button></a>
+		<a href="https://www.google.com/search?q=c%C3%A1o"><button class="clickclick" id="l11" href="https://www.google.com/search?q=c%C3%A1o">Khối 11</button></a>
+		<a href="https://www.google.com/search?q=th%E1%BB%8F"><button class="clickclick" id="l12" href="https://www.google.com/search?q=th%E1%BB%8F">Khối 12</button></a>
+	</div>
   </div>
 </body>
 </html>
